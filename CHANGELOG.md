@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.3.0](https://github.com/movoid12/buntega-kollektiv/compare/v1.2.0...v1.3.0) (2026-12-06)
+
+
+### Features
+
+* add lazy loading to 2018 poster image ([#32](https://github.com/movoid12/buntega-kollektiv/issues/32)) ([70b28d5](https://github.com/movoid12/buntega-kollektiv/commit/70b28d5986c3c1c9a502c58418af020452dc9222))
+
+
+### Bug Fixes
+
+* clarify wording in Copilot workspace instructions ([ecefe95](https://github.com/movoid12/buntega-kollektiv/commit/ecefe95096cb2f4b775599bc20d2085a01977fd4))
+
 ## [1.1.0](https://github.com/movoid12/buntega-kollektiv/compare/v1.0.0...v1.1.0) (2026-02-08)
 
 
