@@ -7,6 +7,9 @@ trustPolicyExclude:
 
 shellEmulator: true
 
+overrides:
+  katex: 0.18.2
+
 allowBuilds:
   sharp: true
   unrs-resolver: false

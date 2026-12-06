@@ -1,3 +1,5 @@
+const currentYear = new Date().getFullYear()
+
 export default function Footer() {
   return (
     <footer className="py-16 px-6 border-t border-gray-100">
@@ -14,7 +16,7 @@ export default function Footer() {
           <p className="text-gray-500 font-light text-sm">
             ©
             {' '}
-            {new Date().getFullYear().toString()}
+            {currentYear.toString()}
             {' '}
             Buntega Kollektiv. All rights reserved.
           </p>

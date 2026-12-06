@@ -13,27 +13,28 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository 🛎️
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v6
 
       - name: Use Node.js 24 🟢
         uses: actions/setup-node@v6
         with:
           node-version: 24
-
-      - name: Setup
-        run: npm i -g @antfu/ni
+          cache: pnpm
 
       - name: Install dependencies 📦
-        run: nci
+        run: pnpm install --frozen-lockfile
 
       - name: Build Project 🏗️
-        run: nr build
+        run: pnpm build
 
       - name: Lint 🔍
-        run: nr lint
+        run: pnpm lint
 
       - name: Typecheck
-        run: nr typecheck
+        run: pnpm typecheck
 
       - name: Audit (high severity only) 🔒
         run: pnpm audit --audit-level high
