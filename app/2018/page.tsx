@@ -86,6 +86,7 @@ export default function Festival2018() {
                       width={400}
                       height={533}
                       className="object-fit w-full h-full rounded-lg"
+                      loading="lazy"
                     />
                   </div>
                   <p className="text-gray-500 font-light mb-2">
